@@ -1,0 +1,72 @@
+[
+  {
+    "product": "Cooking Oil",
+    "week": 200,
+    "logged_at": "2026-03-13 20:54:07",
+    "old_stock": 520,
+    "demand_used": 392,
+    "new_stock": 128,
+    "reorder_qty": 660,
+    "eoq_qty": 529,
+    "action": "REORDER_URGENT",
+    "stockout": false,
+    "confidence": 0.95,
+    "supplier": "Supplier A"
+  },
+  {
+    "product": "Rice",
+    "week": 200,
+    "logged_at": "2026-03-18 00:39:46",
+    "old_stock": 850,
+    "demand_used": 512,
+    "new_stock": 338,
+    "reorder_qty": 271,
+    "eoq_qty": 428,
+    "action": "REORDER_NORMAL",
+    "stockout": false,
+    "confidence": 0.85,
+    "supplier": "supplier b"
+  },
+  {
+    "product": "Rice",
+    "week": 201,
+    "logged_at": "2026-03-18 00:41:27",
+    "old_stock": 338,
+    "demand_used": 536,
+    "new_stock": 0,
+    "reorder_qty": 646,
+    "eoq_qty": 438,
+    "action": "REORDER_URGENT",
+    "stockout": true,
+    "confidence": 0.95,
+    "supplier": "supplier a"
+  },
+  {
+    "product": "Rice",
+    "week": 202,
+    "logged_at": "2026-03-18 00:43:13",
+    "old_stock": 0,
+    "demand_used": 602,
+    "new_stock": 0,
+    "reorder_qty": 898,
+    "eoq_qty": 464,
+    "action": "REORDER_URGENT",
+    "stockout": true,
+    "confidence": 0.95,
+    "supplier": "supplier a"
+  },
+  {
+    "product": "Rice",
+    "week": 203,
+    "logged_at": "2026-03-18 11:15:22",
+    "old_stock": 0,
+    "demand_used": 618,
+    "new_stock": 0,
+    "reorder_qty": 909,
+    "eoq_qty": 470,
+    "action": "REORDER_URGENT",
+    "stockout": true,
+    "confidence": 0.95,
+    "supplier": "supplier a"
+  }
+]

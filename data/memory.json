@@ -1,0 +1,70 @@
+[
+  {
+    "id": "run_20260318_003946_260591",
+    "text": "Product Rice. Demand 512 confidence 0.85 risk 0.152. Action REORDER_NORMAL qty 271 EOQ 428. Supplier supplier b reliability 0.88. Feedback APPROVE_SUPPLIER. Consensus rounds 0.",
+    "metadata": {
+      "product": "Rice",
+      "demand": 512,
+      "demand_confidence": 0.85,
+      "risk_score": 0.152,
+      "reorder_action": "REORDER_NORMAL",
+      "reorder_qty": 271,
+      "supplier": "supplier b",
+      "recommendation": "APPROVE_SUPPLIER",
+      "consensus_rounds": 0,
+      "bullwhip": false,
+      "timestamp": "2026-03-18T00:39:46.260588"
+    }
+  },
+  {
+    "id": "run_20260318_004127_238292",
+    "text": "Product Rice. Demand 536 confidence 0.85 risk 0.198. Action REORDER_URGENT qty 646 EOQ 438. Supplier supplier a reliability 0.973. Feedback APPROVE_SUPPLIER. Consensus rounds 0.",
+    "metadata": {
+      "product": "Rice",
+      "demand": 536,
+      "demand_confidence": 0.85,
+      "risk_score": 0.198,
+      "reorder_action": "REORDER_URGENT",
+      "reorder_qty": 646,
+      "supplier": "supplier a",
+      "recommendation": "APPROVE_SUPPLIER",
+      "consensus_rounds": 0,
+      "bullwhip": false,
+      "timestamp": "2026-03-18T00:41:27.238289"
+    }
+  },
+  {
+    "id": "run_20260318_004313_131406",
+    "text": "Product Rice. Demand 602 confidence 0.85 risk 0.193. Action REORDER_URGENT qty 898 EOQ 464. Supplier supplier a reliability 0.976. Feedback APPROVE_SUPPLIER. Consensus rounds 0.",
+    "metadata": {
+      "product": "Rice",
+      "demand": 602,
+      "demand_confidence": 0.85,
+      "risk_score": 0.193,
+      "reorder_action": "REORDER_URGENT",
+      "reorder_qty": 898,
+      "supplier": "supplier a",
+      "recommendation": "APPROVE_SUPPLIER",
+      "consensus_rounds": 0,
+      "bullwhip": false,
+      "timestamp": "2026-03-18T00:43:13.131399"
+    }
+  },
+  {
+    "id": "run_20260318_111522_758448",
+    "text": "Product Rice. Demand 618 confidence 0.85 risk 0.218. Action REORDER_URGENT qty 909 EOQ 470. Supplier supplier a reliability 0.978. Feedback APPROVE_SUPPLIER. Consensus rounds 0.",
+    "metadata": {
+      "product": "Rice",
+      "demand": 618,
+      "demand_confidence": 0.85,
+      "risk_score": 0.218,
+      "reorder_action": "REORDER_URGENT",
+      "reorder_qty": 909,
+      "supplier": "supplier a",
+      "recommendation": "APPROVE_SUPPLIER",
+      "consensus_rounds": 0,
+      "bullwhip": false,
+      "timestamp": "2026-03-18T11:15:22.758445"
+    }
+  }
+]

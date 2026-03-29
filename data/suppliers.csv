@@ -1,0 +1,5 @@
+supplier,tier,cost_per_100,delivery_time,past_delays,quality_score,reliability,consecutive_failures,total_orders,successful_orders
+supplier a,Premium,14400,3,0,0.96,0.98,0,4,4
+supplier b,Balanced,12000,5,0,0.9,0.865,0,1,1
+supplier c,Budget,9360,8,2,0.76,0.72,0,0,0
+supplier d,Risky,7440,11,3,0.6,0.55,0,0,0

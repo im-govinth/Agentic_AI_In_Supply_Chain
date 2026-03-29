@@ -1,0 +1,8 @@
+product,unit,base_price_inr,current_stock,reorder_level,holding_cost,lead_time,past_delay,pending_reorder,stockout_count
+Rice,5kg bag,280,0,300,2.8,5,1,909,3
+Wheat Flour,5kg bag,220,620,200,2.2,4,0,0,0
+Milk,1 litre,58,1400,500,0.58,2,1,0,0
+Butter,500g,260,280,80,2.6,4,2,0,0
+Ice Cream,1 litre,180,180,60,1.8,3,0,0,0
+Cooking Oil,1 litre,140,128,150,1.4,5,1,660,0
+Sugar,1 kg,45,900,300,0.45,3,0,0,0
